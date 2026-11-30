@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,124 · **Forks**: 182 · **Open issues**: 189 · **Contributors**: 28
+- **Stars**: 5,123 · **Forks**: 182 · **Open issues**: 189 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -57,29 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 90d | 2026-08-31 | 0 | 1 | 2 | 0 | 1 | 2 |
-| last180d | 2026-06-02 | 1 | 13 | 2 | 7 | 3 | 17 |
-| 360d | 2025-12-04 | 3 | 31 | 5 | 20 | 3 | 42 |
-| last720d | 2024-12-09 | 4 | 41 | 6 | 24 | 8 | 51 |
-
-## Distribution status
-
-Reported by **83** distros on [repology.org](https://repology.org/project/s-tui). **22** are ✅ on the latest upstream release, **54** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.5.0` | ✅ latest |
-| Debian 14 | `1.5.0` | ✅ latest |
-| Debian 13 | `1.1.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.3.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.1.6` | ⚠️ outdated |
-| Arch | `1.5.0` | ✅ latest |
-| Fedora rawhide | `1.4.0` | ⚠️ outdated |
-| Nix unstable | `1.5.0` | ✅ latest |
-| Alpine edge | `1.2.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.5.0` | ✅ latest |
+| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 90d | 2026-09-01 | 0 | 1 | 2 | 0 | 1 | 2 |
+| last180d | 2026-06-03 | 1 | 13 | 2 | 7 | 3 | 17 |
+| 360d | 2025-12-05 | 3 | 31 | 5 | 20 | 3 | 42 |
+| last720d | 2024-12-10 | 4 | 41 | 6 | 24 | 8 | 51 |
 
 ## Improve this data
 
@@ -90,4 +73,4 @@ Install metadata for s-tui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:50:52Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:24:55Z._
