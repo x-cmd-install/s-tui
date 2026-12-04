@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.5.0"
   latestRelease: "v1.5.0"
   latestPrerelease: "v0.8.3"
-  collectedAt: 2026-12-02T23:56:55Z
+  collectedAt: 2026-12-04T03:28:25Z
 timeline:
   created: 2017-04-09
   lastCommit: 2026-09-15
@@ -29,7 +29,7 @@ language:
 totalBytes: 368703
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 1
@@ -37,7 +37,7 @@ recent:
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 2
@@ -45,31 +45,31 @@ recent:
     openIssue: 1
     commit: 0
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
     mergedPR: 1
     openPR: 2
     closedIssue: 0
     openIssue: 1
-    commit: 2
+    commit: 0
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 1
     mergedPR: 13
     openPR: 2
     closedIssue: 7
     openIssue: 3
-    commit: 17
+    commit: 0
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 3
     mergedPR: 31
     openPR: 5
     closedIssue: 20
     openIssue: 3
-    commit: 42
+    commit: 0
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 4
     mergedPR: 41
     openPR: 6
@@ -85,7 +85,7 @@ total:
   commit: 523
 ---
 path: /home/runner/.x-repo/github.com/amanusk/s-tui
-collectedAt: 2026-12-02T23:56:56Z
+collectedAt: 2026-12-04T03:28:27Z
 loc:
   Python:
     code: 7529
