@@ -1,41 +1,4 @@
-- repo: deepin_25
-  subrepo: community
-  srcname: s-tui
-  binnames:
-    - s-tui
-  visiblename: s-tui
-  version: 1.1.4
-  origversion: 1.1.4-1
-  status: outdated
-  maintainers:
-    - jcc@debian.org
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: s-tui
-  binnames:
-    - s-tui
-  visiblename: s-tui
-  version: 1.0.2
-  origversion: 1.0.2-2
-  status: outdated
-  maintainers:
-    - jcc@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: s-tui
-  binnames:
-    - s-tui
-  visiblename: s-tui
-  version: 1.5.0
-  origversion: 1.5.0-1
-  status: newest
-  maintainers:
-    - jcc@debian.org
-  categories:
-    - misc
-- repo: manjaro_unstable
+- repo: arch
   subrepo: extra
   srcname: s-tui
   binname: s-tui
@@ -46,147 +9,159 @@
   summary: Terminal UI stress test and monitoring tool
   licenses:
     - GPL-2.0-only
-- repo: chimera
-  subrepo: user
+- repo: aur
+  srcname: s-tui-git
+  binname: s-tui-git
+  visiblename: s-tui-git
+  version: v0.8.3.r115.g37ca30c
+  origversion: v0.8.3.r115.g37ca30c-2
+  status: rolling
+  summary: Terminal UI stress test and monitoring tool
+  maintainers:
+    - lesto@aur
+  licenses:
+    - GPLv2
+- repo: alpine_3_18
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui
+  visiblename: s-tui
+  version: 1.1.4
+  origversion: 1.1.4-r2
+  status: outdated
+  summary: Terminal-based CPU stress and monitoring utility
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_18
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui-pyc
+  visiblename: s-tui-pyc
+  version: 1.1.4
+  origversion: 1.1.4-r2
+  status: outdated
+  summary: Precompiled Python bytecode for s-tui
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui
+  visiblename: s-tui
+  version: 1.1.4
+  origversion: 1.1.4-r2
+  status: outdated
+  summary: Terminal-based CPU stress and monitoring utility
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui-pyc
+  visiblename: s-tui-pyc
+  version: 1.1.4
+  origversion: 1.1.4-r2
+  status: outdated
+  summary: Precompiled Python bytecode for s-tui
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui
+  visiblename: s-tui
+  version: 1.1.6
+  origversion: 1.1.6-r1
+  status: outdated
+  summary: Terminal-based CPU stress and monitoring utility
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui-pyc
+  visiblename: s-tui-pyc
+  version: 1.1.6
+  origversion: 1.1.6-r1
+  status: outdated
+  summary: Precompiled Python bytecode for s-tui
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui
+  visiblename: s-tui
+  version: 1.1.6
+  origversion: 1.1.6-r1
+  status: outdated
+  summary: Terminal-based CPU stress and monitoring utility
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui-pyc
+  visiblename: s-tui-pyc
+  version: 1.1.6
+  origversion: 1.1.6-r1
+  status: outdated
+  summary: Precompiled Python bytecode for s-tui
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui
+  visiblename: s-tui
+  version: 1.1.6
+  origversion: 1.1.6-r1
+  status: outdated
+  summary: Terminal-based CPU stress and monitoring utility
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: s-tui
+  binname: s-tui-pyc
+  visiblename: s-tui-pyc
+  version: 1.1.6
+  origversion: 1.1.6-r1
+  status: outdated
+  summary: Precompiled Python bytecode for s-tui
+  maintainers:
+    - kaythomas@pm.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: manjaro_stable
+  subrepo: extra
   srcname: s-tui
   binname: s-tui
   visiblename: s-tui
   version: 1.5.0
-  origversion: 1.5.0-r0
+  origversion: 1.5.0-1
   status: newest
-  summary: CPU performance monitor
+  summary: Terminal UI stress test and monitoring tool
   licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui
-  visiblename: s-tui
-  version: 1.1.4
-  origversion: 1.1.4-r2
-  status: outdated
-  summary: Terminal-based CPU stress and monitoring utility
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui-pyc
-  visiblename: s-tui-pyc
-  version: 1.1.4
-  origversion: 1.1.4-r2
-  status: outdated
-  summary: Precompiled Python bytecode for s-tui
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui
-  visiblename: s-tui
-  version: 1.1.4
-  origversion: 1.1.4-r2
-  status: outdated
-  summary: Terminal-based CPU stress and monitoring utility
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui-pyc
-  visiblename: s-tui-pyc
-  version: 1.1.4
-  origversion: 1.1.4-r2
-  status: outdated
-  summary: Precompiled Python bytecode for s-tui
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui
-  visiblename: s-tui
-  version: 1.1.6
-  origversion: 1.1.6-r1
-  status: outdated
-  summary: Terminal-based CPU stress and monitoring utility
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui-pyc
-  visiblename: s-tui-pyc
-  version: 1.1.6
-  origversion: 1.1.6-r1
-  status: outdated
-  summary: Precompiled Python bytecode for s-tui
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui
-  visiblename: s-tui
-  version: 1.1.6
-  origversion: 1.1.6-r1
-  status: outdated
-  summary: Terminal-based CPU stress and monitoring utility
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui-pyc
-  visiblename: s-tui-pyc
-  version: 1.1.6
-  origversion: 1.1.6-r1
-  status: outdated
-  summary: Precompiled Python bytecode for s-tui
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui
-  visiblename: s-tui
-  version: 1.1.6
-  origversion: 1.1.6-r1
-  status: outdated
-  summary: Terminal-based CPU stress and monitoring utility
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: s-tui
-  binname: s-tui-pyc
-  visiblename: s-tui-pyc
-  version: 1.1.6
-  origversion: 1.1.6-r1
-  status: outdated
-  summary: Precompiled Python bytecode for s-tui
-  maintainers:
-    - kaythomas@pm.me
-  licenses:
-    - GPL-2.0-or-later
+    - GPL-2.0-only
 - repo: alpine_3_23
   subrepo: community
   srcname: s-tui
@@ -333,7 +308,7 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
-- repo: arch
+- repo: manjaro_testing
   subrepo: extra
   srcname: s-tui
   binname: s-tui
@@ -344,25 +319,35 @@
   summary: Terminal UI stress test and monitoring tool
   licenses:
     - GPL-2.0-only
-- repo: aur
-  srcname: s-tui-git
-  binname: s-tui-git
-  visiblename: s-tui-git
-  version: v0.8.3.r115.g37ca30c
-  origversion: v0.8.3.r115.g37ca30c-2
-  status: rolling
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: s-tui
+  binname: s-tui
+  visiblename: s-tui
+  version: 1.5.0
+  origversion: 1.5.0-1
+  status: newest
   summary: Terminal UI stress test and monitoring tool
-  maintainers:
-    - lesto@aur
   licenses:
-    - GPLv2
+    - GPL-2.0-only
+- repo: chimera
+  subrepo: user
+  srcname: s-tui
+  binname: s-tui
+  visiblename: s-tui
+  version: 1.5.0
+  origversion: 1.5.0-r1
+  status: newest
+  summary: CPU performance monitor
+  licenses:
+    - GPL-2.0-or-later
 - repo: chimera
   subrepo: user
   srcname: s-tui
   binname: s-tui-pycache
   visiblename: s-tui-pycache
   version: 1.5.0
-  origversion: 1.5.0-r0
+  origversion: 1.5.0-r1
   status: newest
   summary: CPU performance monitor (Python bytecode)
   licenses:
@@ -445,6 +430,43 @@
     - jcc@debian.org
   categories:
     - utils
+- repo: deepin_25
+  subrepo: community
+  srcname: s-tui
+  binnames:
+    - s-tui
+  visiblename: s-tui
+  version: 1.1.4
+  origversion: 1.1.4-1
+  status: outdated
+  maintainers:
+    - jcc@debian.org
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: s-tui
+  binnames:
+    - s-tui
+  visiblename: s-tui
+  version: 1.0.2
+  origversion: 1.0.2-2
+  status: outdated
+  maintainers:
+    - jcc@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: s-tui
+  binnames:
+    - s-tui
+  visiblename: s-tui
+  version: 1.5.0
+  origversion: 1.5.0-1
+  status: newest
+  maintainers:
+    - jcc@debian.org
+  categories:
+    - misc
 - repo: fedora_40
   subrepo: release
   srcname: s-tui
@@ -682,28 +704,6 @@
     - GPL-2
   categories:
     - app-admin
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: s-tui
-  binname: s-tui
-  visiblename: s-tui
-  version: 1.5.0
-  origversion: 1.5.0-1
-  status: newest
-  summary: Terminal UI stress test and monitoring tool
-  licenses:
-    - GPL-2.0-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: s-tui
-  binname: s-tui
-  visiblename: s-tui
-  version: 1.5.0
-  origversion: 1.5.0-1
-  status: newest
-  summary: Terminal UI stress test and monitoring tool
-  licenses:
-    - GPL-2.0-only
 - repo: nix_stable_26_05
   srcname: s-tui
   visiblename: s-tui
@@ -789,7 +789,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: s-tui
   binnames:
     - s-tui
@@ -802,7 +802,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: s-tui
   binnames:
     - s-tui
