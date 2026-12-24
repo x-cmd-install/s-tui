@@ -57,29 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 2 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-24 | 1 | 2 | 1 | 0 | 1 | 5 |
-| 90d | 2026-09-24 | 1 | 3 | 1 | 0 | 1 | 5 |
-| last180d | 2026-06-26 | 2 | 16 | 1 | 8 | 2 | 22 |
-| 360d | 2025-12-28 | 4 | 33 | 4 | 20 | 2 | 46 |
-| last720d | 2025-01-02 | 5 | 44 | 5 | 26 | 6 | 56 |
-
-## Distribution status
-
-Reported by **82** distros on [repology.org](https://repology.org/project/s-tui). **22** are ✅ on the latest upstream release, **54** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.5.0` | ✅ latest |
-| Debian 14 | `1.5.0` | ✅ latest |
-| Debian 13 | `1.1.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.3.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.1.6` | ⚠️ outdated |
-| Arch | `1.5.0` | ✅ latest |
-| Fedora rawhide | `1.4.0` | ⚠️ outdated |
-| Nix unstable | `1.5.0` | ✅ latest |
-| Alpine edge | `1.2.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.5.0` | ✅ latest |
+| 30d | 2026-11-24 | 1 | 2 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-25 | 1 | 2 | 1 | 0 | 1 | 5 |
+| 90d | 2026-09-25 | 1 | 3 | 1 | 0 | 1 | 5 |
+| last180d | 2026-06-27 | 2 | 16 | 1 | 8 | 2 | 22 |
+| 360d | 2025-12-29 | 4 | 33 | 4 | 20 | 2 | 46 |
+| last720d | 2025-01-03 | 5 | 44 | 5 | 26 | 6 | 56 |
 
 ## Improve this data
 
@@ -90,4 +73,4 @@ Install metadata for s-tui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:59:13Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:52:00Z._
