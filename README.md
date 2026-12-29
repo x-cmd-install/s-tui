@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 2 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-29 | 1 | 2 | 2 | 0 | 1 | 5 |
-| 90d | 2026-09-29 | 1 | 3 | 2 | 0 | 1 | 5 |
-| last180d | 2026-07-01 | 2 | 16 | 2 | 8 | 2 | 22 |
-| 360d | 2026-01-02 | 4 | 33 | 5 | 20 | 2 | 46 |
-| last720d | 2025-01-07 | 5 | 44 | 6 | 26 | 6 | 56 |
+| 30d | 2026-11-29 | 1 | 2 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-30 | 1 | 2 | 2 | 0 | 1 | 5 |
+| 90d | 2026-09-30 | 1 | 3 | 2 | 0 | 1 | 5 |
+| last180d | 2026-07-02 | 2 | 16 | 2 | 8 | 2 | 22 |
+| 360d | 2026-01-03 | 4 | 33 | 5 | 20 | 2 | 46 |
+| last720d | 2025-01-08 | 5 | 44 | 6 | 26 | 6 | 56 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for s-tui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:11Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:42:50Z._
